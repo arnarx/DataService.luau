@@ -30,6 +30,7 @@ local Config: DataConfig = {
 		leaderstatNames = {
 			"Money",
 			"Level",
+			"Diamonds"
 		}
 	}
 }
